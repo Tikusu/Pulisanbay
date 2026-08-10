@@ -27,7 +27,7 @@ $navStyle = "";
   <section class="act-water" id="water-sports">
     <div class="act-water__inner">
       <!-- Image side -->
-      <div class="act-water__img-stack reveal">
+      <div class="act-water__img-stack">
         <div class="act-water__img-main">
           <img src="/assets/images/activities/kayaking.webp" alt="Kayaking at Pulisanbay">
         </div>
@@ -38,13 +38,15 @@ $navStyle = "";
       </div>
 
       <!-- Text side -->
-      <div class="act-water__content reveal reveal-delay-1">
+      <div class="act-water__content">
         <span class="section-label">On the Water</span>
-        <h2>Paddleboarding &amp; Kayaking</h2>
-        <p>Glide across the calm turquoise waters of Pulisan Bay at your own pace. Our stand-up paddleboards and sea
+        <h2 class="reveal reveal-delay-1">Paddleboarding &amp; Kayaking</h2>
+        <p class="reveal reveal-delay-2">Glide across the calm turquoise waters of Pulisan Bay at your own pace. Our
+          stand-up paddleboards and sea
           kayaks are the perfect way to explore hidden coves, mangrove channels, and coastline formations that are
           inaccessible by land.</p>
-        <p>Early morning and sunset sessions are particularly magical — when the bay transforms into a mirror reflecting
+        <p class="reveal reveal-delay-3">Early morning and sunset sessions are particularly magical — when the bay
+          transforms into a mirror reflecting
           the sky's most spectacular palette.</p>
 
         <!-- <ul class="act-water__features">
@@ -64,7 +66,7 @@ $navStyle = "";
     <div class="act-marine__bubble"></div>
     <div class="act-marine__bubble"></div>
 
-    <div class="act-marine__inner reveal">
+    <div class="act-marine__inner">
       <!-- Left: Image -->
       <div class="act-marine__img-panel">
         <img src="/assets/images/activities/diving.webp" alt="Scuba Diving at Pulisanbay">
@@ -74,14 +76,16 @@ $navStyle = "";
       <div class="act-marine__text-panel">
         <div>
           <span class="section-label">Marine Adventures</span>
-          <h2>Scuba Diving &amp; Snorkeling</h2>
-          <p>Descend into the heart of the Coral Triangle — one of Earth's most biodiverse marine ecosystems. Our
+          <h2 class="reveal reveal-delay-1">Scuba Diving &amp; Snorkeling</h2>
+          <p class="reveal reveal-delay-2">Descend into the heart of the Coral Triangle — one of Earth's most biodiverse
+            marine ecosystems. Our
             dive masters will guide you through vibrant coral walls, underwater caves, and encounters with sea
             turtles, reef sharks, and schools of tropical fish.</p>
-          <p>For those who prefer the surface, our snorkeling excursions reveal a world of color just below the
+          <p class="reveal reveal-delay-3">For those who prefer the surface, our snorkeling excursions reveal a world of
+            color just below the
             waterline — with visibility that stretches to the horizon.</p>
 
-          <div class="act-marine__stats reveal reveal-delay-1">
+          <div class="act-marine__stats">
             <div class="act-marine__stat">
               <span class="act-marine__stat-num">40+</span>
               <span class="act-marine__stat-label">Dive Sites</span>
@@ -104,13 +108,14 @@ $navStyle = "";
     <div class="act-trails__inner">
 
       <!-- Text column -->
-      <div class="act-trails__content reveal">
+      <div class="act-trails__content">
         <span class="section-label">Land Adventures</span>
-        <h2>Eco-Trails</h2>
-        <p>Traverse ancient trails that wind through tropical forests and open onto sweeping savanna vistas. Our guided
+        <h2 class="reveal reveal-delay-1">Eco-Trails</h2>
+        <p class="reveal reveal-delay-2">Traverse ancient trails that wind through tropical forests and open onto
+          sweeping savanna vistas. Our guided
           treks range from gentle coastal walks to challenging hill climbs — each rewarding you with breathtaking
           panoramas of the bay, the hills, and the distant ocean horizon.</p>
-        <p>Every path tells a story of the land — from unique plants of Minahasa, to the
+        <p class="reveal reveal-delay-3">Every path tells a story of the land — from unique plants of Minahasa, to the
           geological formations shaped by millennia of wind and water.</p>
 
         <div class="act-trails__img-stack left-stack" style="margin-top: 3rem;">
@@ -121,7 +126,7 @@ $navStyle = "";
       </div>
 
       <!-- Image column -->
-      <div class="act-trails__img-col reveal reveal-delay-2">
+      <div class="act-trails__img-col">
         <div class="act-trails__img-stack right-stack">
           <div class="act-trails__img-main">
             <img src="/assets/images/activities/eco-trail.webp" alt="Tropical forest at Pulisanbay">
@@ -129,12 +134,12 @@ $navStyle = "";
         </div>
         <p class="act-trails__img-caption">Ancient paths through living wilderness</p>
 
-        <div class="act-trails__chips reveal reveal-delay-1" style="margin-top: 2rem;">
-          <span class="act-trails__chip"><i class="fas fa-seedling"></i> Plants</span>
-          <span class="act-trails__chip"><i class="fas fa-mountain"></i> Hill Climbs</span>
-          <span class="act-trails__chip"><i class="fas fa-binoculars"></i> Bird Watching</span>
-          <span class="act-trails__chip"><i class="fas fa-water"></i> Coastal Walks</span>
-          <span class="act-trails__chip"><i class="fas fa-compass"></i> Guided Routes</span>
+        <div class="act-trails__chips" style="margin-top: 2rem;">
+          <span class="act-trails__chip reveal"><i class="fas fa-seedling"></i> Plants</span>
+          <span class="act-trails__chip reveal reveal-delay-1"><i class="fas fa-mountain"></i> Hill Climbs</span>
+          <span class="act-trails__chip reveal reveal-delay-2"><i class="fas fa-binoculars"></i> Bird Watching</span>
+          <span class="act-trails__chip reveal reveal-delay-3"><i class="fas fa-water"></i> Coastal Walks</span>
+          <span class="act-trails__chip reveal reveal-delay-4"><i class="fas fa-compass"></i> Guided Routes</span>
         </div>
       </div>
     </div>
@@ -142,13 +147,14 @@ $navStyle = "";
 
   <!-- WILDLIFE 3D CAROUSEL -->
   <section class="wildlife-section" id="wildlife-carousel">
-    <div class="wildlife-header reveal">
+    <div class="wildlife-header">
       <span class="section-label">Wildlife Encounters</span>
-      <h2>Guardians of the Wallacea</h2>
-      <p>Meet the extraordinary endemic wildlife that calls this region home — each species a living testament to
+      <h2 class="reveal reveal-delay-1">Guardians of the Wallacea</h2>
+      <p class="reveal reveal-delay-2">Meet the extraordinary endemic wildlife that calls this region home — each
+        species a living testament to
         millions of years of evolution.</p>
     </div>
-    <div class="carousel-3d-wrapper reveal reveal-delay-1">
+    <div class="carousel-3d-wrapper">
       <!-- Swiper -->
       <div class="swiper wildlife-swiper">
         <div class="swiper-wrapper">
@@ -222,19 +228,20 @@ $navStyle = "";
   <section class="act-climb" id="rock-climbing">
     <div class="act-climb__inner">
       <!-- Image panel — tall & vertical -->
-      <div class="act-climb__img-panel reveal">
+      <div class="act-climb__img-panel">
         <img src="/assets/images/activities/rock-climbing.webp" alt="Rock Climbing at Pulisanbay coastline">
       </div>
 
       <!-- Text panel -->
-      <div class="act-climb__text-panel reveal reveal-delay-1">
+      <div class="act-climb__text-panel">
         <div class="act-climb__text-inner">
           <span class="section-label">Vertical Adventures</span>
-          <h2>Rock Climbing</h2>
-          <p>Challenge yourself on the natural limestone formations and volcanic rock faces that define Pulisanbay's
+          <h2 class="reveal reveal-delay-1">Rock Climbing</h2>
+          <p class="reveal reveal-delay-2">Challenge yourself on the natural limestone formations and volcanic rock
+            faces that define Pulisanbay's
             dramatic coastline. With routes ranging from beginner-friendly to advanced, every climber finds their
             perfect ascent.</p>
-          <p>Our experienced guides provide all equipment and safety briefings.</p>
+          <p class="reveal reveal-delay-3">Our experienced guides provide all equipment and safety briefings.</p>
         </div>
       </div>
     </div>
