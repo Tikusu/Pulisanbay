@@ -26,10 +26,10 @@ $navStyle = ""; ?>
     <div class="gast-culinary__inner">
 
       <!-- Column 1: Label + Title + Description + 2 stacked images -->
-      <div class="gast-culinary__content reveal">
+      <div class="gast-culinary__content">
         <span class="section-label">Culinary Icons</span>
-        <h2>Flavors of North Sulawesi</h2>
-        <p>Discover the bold, aromatic, and unforgettable flavors that define Minahasa cuisine — a culinary tradition
+        <h2 class="reveal reveal-delay-1">Flavors of North Sulawesi</h2>
+        <p class="reveal reveal-delay-2">Discover the bold, aromatic, and unforgettable flavors that define Minahasa cuisine — a culinary tradition
           shaped by centuries of spice trade, coastal abundance, and mountain harvests.</p>
 
         <!-- Image slider below text -->
@@ -59,7 +59,7 @@ $navStyle = ""; ?>
       </div>
 
       <!-- Column 2: Hero image + caption + dish list -->
-      <div class="gast-culinary__img-col reveal reveal-delay-2">
+      <div class="gast-culinary__img-col">
         <div class="gast-culinary__img-stack gast-culinary__img-stack--right">
           <div class="gast-culinary__img-main">
             <img src="/assets/images/gastronomy/flavours-of-north-sulawesi.webp" alt="Flavours of North Sulawesi">
@@ -75,18 +75,18 @@ $navStyle = ""; ?>
   <section class="gast-philosophy" id="sea-to-table">
     <div class="gast-philosophy__inner">
       <!-- Text panel — left -->
-      <div class="gast-philosophy__text-panel reveal">
+      <div class="gast-philosophy__text-panel">
         <div class="gast-philosophy__text-inner">
           <span class="section-label">Our Philosophy</span>
-          <h2>Sea-to-Table</h2>
-          <p>At Pulisanbay, the distance between the ocean and your plate is measured not in miles, but in hours. Our
+          <h2 class="reveal reveal-delay-1">Sea-to-Table</h2>
+          <p class="reveal reveal-delay-2">At Pulisanbay, the distance between the ocean and your plate is measured not in miles, but in hours. Our
             chefs work directly with local fishermen who harvest sustainably from the waters of Pulisan Bay.</p>
-          <p>This isn't just a culinary concept — it's a commitment. By partnering with local fishing communities,
+          <p class="reveal reveal-delay-3">This isn't just a culinary concept — it's a commitment. By partnering with local fishing communities,
             we ensure that traditional fishing practices are sustained and fishermen earn fair wages.</p>
-          <p>From the morning's catch to the evening's masterpiece — experience the purest expression of coastal
+          <p class="reveal reveal-delay-4">From the morning's catch to the evening's masterpiece — experience the purest expression of coastal
             cuisine, enhanced with herbs and spices grown in our own resort gardens.</p>
 
-          <div class="gast-philosophy__stats reveal reveal-delay-1">
+          <div class="gast-philosophy__stats">
             <div class="gast-philosophy__stat">
               <span class="gast-philosophy__stat-num">100%</span>
               <span class="gast-philosophy__stat-label">Local Sourced</span>
@@ -100,7 +100,7 @@ $navStyle = ""; ?>
       </div>
 
       <!-- Image panel — right -->
-      <div class="gast-philosophy__img-panel reveal reveal-delay-1">
+      <div class="gast-philosophy__img-panel">
         <img src="/assets/images/gastronomy/sea-to-table.webp" alt="Sea-to-table dining at Pulisanbay">
       </div>
     </div>
