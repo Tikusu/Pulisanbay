@@ -21,12 +21,12 @@ $navStyle = ""; ?>
   <!-- TENT PACKAGES -->
   <section id="tent-packages" class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Tent Packages</span>
-        <h2>Choose Your Adventure</h2>
-        <p>From premium expedition tents to cozy family shelters — we've curated the perfect camping experience for
+      <div class="section-header"><span class="section-label">Tent Packages</span>
+        <h2 class="reveal reveal-delay-1">Choose Your Adventure</h2>
+        <p class="reveal reveal-delay-2">From premium expedition tents to cozy family shelters — we've curated the perfect camping experience for
           every type of adventurer.</p>
       </div>
-      <div class="swiper noma-tent-swiper reveal">
+      <div class="swiper noma-tent-swiper">
         <div class="swiper-wrapper">
           <div class="swiper-slide noma-tent-slide" style="background-image: url('/assets/images/noma/rendezvous.webp');">
             <div class="noma-tent-slide__body">
@@ -61,8 +61,8 @@ $navStyle = ""; ?>
         </div>
         <div class="swiper-pagination noma-tent-pagination"></div>
       </div>
-      <div class="noma-tent-cta reveal">
-        <a href="https://www.instagram.com/noma.adventure/" target="_blank" rel="noopener noreferrer" class="btn-cta-dark">
+      <div class="noma-tent-cta">
+        <a href="https://www.instagram.com/noma.adventure/" target="_blank" rel="noopener noreferrer" class="btn-cta-dark reveal reveal-delay-3">
           <i class="fab fa-instagram"></i> Learn More <i class="fas fa-arrow-right"></i>
         </a>
       </div>
@@ -73,13 +73,13 @@ $navStyle = ""; ?>
   <section class="section-lg section-bg-white">
     <div class="container">
       <div class="split-section">
-        <div class="reveal">
+        <div>
           <span class="section-label">For the Seasoned Camper</span>
-          <h2 style="margin-bottom:1rem;">Bring Your Own Tent</h2>
-          <p style="color:var(--slate);margin-bottom:1.5rem;">Already have your trusted gear? We welcome experienced
+          <h2 class="reveal reveal-delay-1" style="margin-bottom:1rem;">Bring Your Own Tent</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:1.5rem;">Already have your trusted gear? We welcome experienced
             campers to bring their own tents and pitch on our curated beachfront and hillside campsites. <i>*Tent pitch
               space is free</i></p>
-          <p style="color:var(--slate);margin-bottom:2rem;">Your campsite fee includes access to shared facilities —
+          <p class="reveal reveal-delay-3" style="color:var(--slate);margin-bottom:2rem;">Your campsite fee includes access to shared facilities —
             clean restrooms, showers, and communal fire pits.
           </p>
           <div class="feature-item">
@@ -99,7 +99,7 @@ $navStyle = ""; ?>
           <a href="/contact" class="btn-cta-dark" style="display:none;margin-top:0.5rem;">Inquire About Rates <i
               class="fas fa-arrow-right"></i></a>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div>
           <div class="section-img" style="box-shadow:var(--shadow-lg);"><img
               src="/assets/images/noma/bring-own-tent.webp" alt="NOMA Campsite" class="img-cover"
               style="height:480px;"></div>
@@ -111,16 +111,16 @@ $navStyle = ""; ?>
   <!-- AROUND NOMA -->
   <section class="section-lg section-bg-sand">
     <div class="container">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Around NOMA Campsite</span>
-        <h2>Explore Nature's Wonders</h2>
-        <p>Venture beyond your tent and explore the ancient trails, breathtaking savanna vistas, and diverse flora and
+        <h2 class="reveal reveal-delay-1">Explore Nature's Wonders</h2>
+        <p class="reveal reveal-delay-2">Venture beyond your tent and explore the ancient trails, breathtaking savanna vistas, and diverse flora and
           fauna of Pulisan Bay.</p>
       </div>
       <div class="swiper noma-around-swiper" style="padding-bottom: 3rem;">
         <div class="swiper-wrapper">
           <div class="swiper-slide">
-            <a href="activities.php#land-adventures" class="acco-card reveal">
+            <a href="activities.php#land-adventures" class="acco-card">
               <img src="/assets/images/activities/eco-trail.webp" alt="Trekking" class="acco-card__img">
               <div class="acco-card__content" style="padding-bottom:1rem;">
                 <h3 class="acco-card__title">Trekking</h3>
@@ -128,7 +128,7 @@ $navStyle = ""; ?>
             </a>
           </div>
           <div class="swiper-slide">
-            <a href="activities.php#land-adventures" class="acco-card reveal reveal-delay-1">
+            <a href="activities.php#land-adventures" class="acco-card">
               <img src="/assets/images/activities/savanna.webp" alt="Hiking" class="acco-card__img">
               <div class="acco-card__content" style="padding-bottom:1rem;">
                 <h3 class="acco-card__title">Hiking</h3>
