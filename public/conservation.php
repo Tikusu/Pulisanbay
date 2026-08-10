@@ -23,23 +23,26 @@ $navStyle = ""; ?>
   <section class="section-lg section-bg-white">
     <div class="container">
       <div class="split-section" style="align-items: start;">
-        <div class="reveal"><span class="section-label">Research &amp; <span
+        <div><span class="section-label">Research &amp; <span
               style="color: rgba(140, 198, 64, 1);">Education</span></span>
-          <h2>Wallace Conservation Licoupang</h2>
-          <p style="color:var(--slate);margin-bottom:1.5rem;">Named in honor of Alfred Russel Wallace — the naturalist
+          <h2 class="reveal reveal-delay-1">Wallace Conservation Licoupang</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:1.5rem;">Named in honor of Alfred
+            Russel Wallace — the naturalist
             who first documented the extraordinary biodiversity of this region — the Wallace Conservation Licoupang
             (WCL) serves as Pulisanbay's dedicated center for ecosystem education and regional biodiversity research.
           </p>
-          <p style="color:var(--slate);margin-bottom:1.5rem;">WCL conducts field studies on endemic species, hosts
+          <p class="reveal reveal-delay-3" style="color:var(--slate);margin-bottom:1.5rem;">WCL conducts field studies
+            on endemic species, hosts
             educational programs for visitors and local students, and collaborates with international conservation
             organizations to protect the Wallacea bioregion's unique ecological heritage.</p>
-          <p style="color:var(--slate);margin-bottom:2rem;">Guests are invited to participate in guided conservation
+          <p class="reveal reveal-delay-4" style="color:var(--slate);margin-bottom:2rem;">Guests are invited to
+            participate in guided conservation
             walks, attend wildlife briefings, and even contribute to citizen science projects during their stay.</p>
           <a target="_blank" href="https://indonesiabiru.org/our-projects#e850b215-d1bb-4628-bcfe-7fb9dd046fc8"
-            class="btn-cta-dark" style="background: var(--forest-green);">More About WCL <i
+            class="btn-cta-dark reveal reveal-delay-5" style="background: var(--forest-green);">More About WCL <i
               class="fas fa-arrow-right"></i></a>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div>
           <div class="overlap-gallery">
             <div class="overlap-img overlap-main">
               <img src="/assets/images/conservation/WCL-rangers.webp" alt="WCL Rangers">
@@ -59,16 +62,17 @@ $navStyle = ""; ?>
   <!-- SUSTAINABILITY — 3R Staggered Cards -->
   <section class="cons-3r" id="sustainability">
     <div class="cons-3r__inner">
-      <div class="cons-3r__header reveal">
+      <div class="cons-3r__header">
         <span class="section-label">Sustainability</span>
-        <h2>3R Initiatives</h2>
-        <p>Reduce. Reuse. Recycle. Our comprehensive approach to environmental stewardship ensures that every aspect of
+        <h2 class="reveal reveal-delay-1">3R Initiatives</h2>
+        <p class="reveal reveal-delay-2">Reduce. Reuse. Recycle. Our comprehensive approach to environmental stewardship
+          ensures that every aspect of
           Pulisanbay's operation treads lightly on the earth.</p>
       </div>
 
       <div class="cons-3r__grid">
         <!-- Card 1 — Reduce -->
-        <div class="cons-3r__card reveal">
+        <div class="cons-3r__card">
           <div class="cons-3r__card-content">
             <span class="cons-3r__number"
               style="background-image: linear-gradient(135deg, var(--forest-green), #22C55E);">01</span>
@@ -83,7 +87,7 @@ $navStyle = ""; ?>
         </div>
 
         <!-- Card 2 — Reuse -->
-        <div class="cons-3r__card reveal reveal-delay-1">
+        <div class="cons-3r__card">
           <div class="cons-3r__card-content">
             <span class="cons-3r__number"
               style="background-image: linear-gradient(135deg, var(--oceanic-turquoise), var(--deep-sea));">02</span>
@@ -97,7 +101,7 @@ $navStyle = ""; ?>
         </div>
 
         <!-- Card 3 — Recycle -->
-        <div class="cons-3r__card reveal reveal-delay-2">
+        <div class="cons-3r__card">
           <div class="cons-3r__card-content">
             <span class="cons-3r__number"
               style="background-image: linear-gradient(135deg, var(--savanna-gold), #B8860B);">03</span>
@@ -117,17 +121,19 @@ $navStyle = ""; ?>
   <section class="cons-forest" id="forest-stewardship">
     <div class="cons-forest__inner">
       <!-- Text panel — left side -->
-      <div class="cons-forest__text-panel reveal">
+      <div class="cons-forest__text-panel">
         <div class="cons-forest__text-inner">
           <span class="section-label">Forest Stewardship</span>
-          <h2>Protecting the Protected Forest</h2>
-          <p>Pulisanbay's development is intrinsically linked to the preservation of the surrounding protected forest —
+          <h2 class="reveal reveal-delay-1">Protecting the Protected Forest</h2>
+          <p class="reveal reveal-delay-2">Pulisanbay's development is intrinsically linked to the preservation of the
+            surrounding protected forest —
             a vital habitat for endemic species and a crucial carbon sink for the region.</p>
-          <p>Through active reforestation programs, anti-poaching patrols with trained local rangers, and partnerships
+          <p class="reveal reveal-delay-3">Through active reforestation programs, anti-poaching patrols with trained
+            local rangers, and partnerships
             with international conservation bodies, we ensure that our presence enhances — rather than diminishes — the
             ecological integrity of this irreplaceable landscape.</p>
 
-          <div class="cons-forest__stats reveal reveal-delay-1">
+          <div class="cons-forest__stats">
             <div class="cons-forest__stat">
               <span class="cons-forest__stat-num">500+</span>
               <span class="cons-forest__stat-label">Hectares Protected</span>
@@ -141,7 +147,7 @@ $navStyle = ""; ?>
       </div>
 
       <!-- Image panel — right side -->
-      <div class="cons-forest__img-panel reveal reveal-delay-1">
+      <div class="cons-forest__img-panel">
         <img src="/assets/images/conservation/protected-forest.webp" alt="Protected forest at Pulisanbay">
       </div>
     </div>
@@ -152,10 +158,11 @@ $navStyle = ""; ?>
     <div class="cons-unsrat__inner">
 
       <!-- Column 1: Text + Image 1 below -->
-      <div class="cons-unsrat__content reveal">
+      <div class="cons-unsrat__content">
         <span class="section-label">Academic Partnership</span>
-        <h2>Pulisanbay &times; Universitas Sam Ratulangi</h2>
-        <p>The strategic partnership between Pulisanbay and Universitas Sam Ratulangi (UNSRAT) strengthens conservation
+        <h2 class="reveal reveal-delay-1">Pulisanbay &times; Universitas Sam Ratulangi</h2>
+        <p class="reveal reveal-delay-2">The strategic partnership between Pulisanbay and Universitas Sam Ratulangi
+          (UNSRAT) strengthens conservation
           efforts through the integration of academic research capabilities and regenerative ecotourism management.</p>
 
         <!-- Image 1 below text -->
@@ -176,7 +183,7 @@ $navStyle = ""; ?>
       </div>
 
       <!-- Column 2: Image 2 + Caption + Programs -->
-      <div class="cons-unsrat__img-col reveal reveal-delay-2">
+      <div class="cons-unsrat__img-col">
         <div class="cons-unsrat__img-stack cons-unsrat__img-stack--right">
           <div class="cons-unsrat__img-main">
             <img src="/assets/images/conservation/tree-tagging.webp" alt="Field research with UNSRAT students">
