@@ -124,7 +124,7 @@ $navStyle = "";
           Pulisanbay is a story waiting to unfold.</p>
       </div>
       <div class="grid-4">
-        <div class="reveal reveal-delay-3">
+        <div class="reveal reveal-delay-2">
           <a href="/activities" class="card" style="text-decoration:none;color:inherit;">
             <div class="card-img-wrapper"><img src="/assets/images/activities/activities-hero.webp" alt="Activities"
                 class="card-img"></div>
@@ -135,7 +135,7 @@ $navStyle = "";
             </div>
           </a>
         </div>
-        <div class="reveal reveal-delay-4">
+        <div class="reveal reveal-delay-3">
           <a href="/conservation" class="card" style="text-decoration:none;color:inherit;">
             <div class="card-img-wrapper"><img src="/assets/images/conservation-teaser.webp" alt="Conservation"
                 class="card-img"></div>
@@ -147,7 +147,7 @@ $navStyle = "";
             </div>
           </a>
         </div>
-        <div class="reveal reveal-delay-5">
+        <div class="reveal reveal-delay-4">
           <a href="/culture" class="card" style="text-decoration:none;color:inherit;">
             <div class="card-img-wrapper"><img src="/assets/images/culture/gitar-mama.webp" alt="Culture"
                 class="card-img">
@@ -159,7 +159,7 @@ $navStyle = "";
             </div>
           </a>
         </div>
-        <div class="reveal reveal-delay-6">
+        <div class="reveal reveal-delay-5">
           <a href="/gastronomy" class="card" style="text-decoration:none;color:inherit;">
             <div class="card-img-wrapper"><img src="/assets/images/gastronomy/gastronomy-hero.webp" alt="Gastronomy"
                 class="card-img"></div>
@@ -209,7 +209,7 @@ $navStyle = "";
           </div>
         </div>
       </div>
-      <div class="reveal reveal-delay-5">
+      <div class="reveal reveal-delay-3">
         <a href="/about" class="btn-cta-dark"
           style="background: var(--oceanic-turquoise);font-size:1rem;padding:0.85rem 2.5rem;margin-top:3rem;">
           Learn More <i class="fas fa-arrow-right" style="margin-left:4px;"></i>
