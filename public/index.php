@@ -32,18 +32,20 @@ $navStyle = "";
   <section class="section section-bg-white">
     <div class="container">
       <div class="split-section">
-        <div class="reveal">
+        <div class="">
           <span class="section-label">Regenerative Tourism</span>
-          <h2>More Than a Destination.<br>A Movement.</h2>
-          <p style="color:var(--slate);margin-bottom:1.5rem;">Nestled along the northern shores of Sulawesi within the
+          <h2 class="reveal reveal-delay-1" style="margin-bottom: 0.5rem;">More Than a Destination.<br>A Movement.</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:1rem;">Nestled along the northern
+            shores of Sulawesi within the
             prestigious KEK Likupang Special Economic Zone, Pulisanbay is redefining what it means to travel. Here,
             tourism doesn't take — it gives back.</p>
-          <p style="color:var(--slate);margin-bottom:2rem;">Every trail you walk helps protect ancient forests. Every
+          <p class="reveal reveal-delay-3" style="color:var(--slate);margin-bottom:2rem;">Every trail you walk helps
+            protect ancient forests. Every
             meal you savor sustains local fishermen and farmers. Every sunrise you witness is a testament to an
             ecosystem being lovingly restored. This is not just a holiday — it is a partnership with the earth.</p>
-          <a href="/about" class="btn-cta-dark">Our Story <i class="fas fa-arrow-right"></i></a>
+          <a href="/about" class="btn-cta-dark reveal reveal-delay-4">Our Story <i class="fas fa-arrow-right"></i></a>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div class="">
           <div class="section-img" style="box-shadow:var(--shadow-lg);">
             <img src="/assets/images/regenerative-tourism.webp" alt="Pulisanbay Landscape" class="img-cover"
               style="height: 100%;">
@@ -119,7 +121,7 @@ $navStyle = "";
         <p>Dive into the Coral Triangle. Trek ancient savanna trails. Taste the ocean's harvest. Every experience at
           Pulisanbay is a story waiting to unfold.</p>
       </div>
-      <div class="grid-4 reveal">
+      <div class="grid-4">
         <a href="/activities" class="card" style="text-decoration:none;color:inherit;">
           <div class="card-img-wrapper"><img src="/assets/images/activities/activities-hero.webp" alt="Activities"
               class="card-img"></div>
@@ -139,7 +141,8 @@ $navStyle = "";
           </div>
         </a>
         <a href="/culture" class="card" style="text-decoration:none;color:inherit;">
-          <div class="card-img-wrapper"><img src="/assets/images/culture/gitar-mama.webp" alt="Culture" class="card-img">
+          <div class="card-img-wrapper"><img src="/assets/images/culture/gitar-mama.webp" alt="Culture"
+              class="card-img">
           </div>
           <div class="card-body">
             <h3>Culture</h3>
