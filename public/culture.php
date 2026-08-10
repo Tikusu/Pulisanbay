@@ -27,14 +27,16 @@ $navStyle = ""; ?>
     <div class="cult-waruga__inner">
 
       <!-- Text column -->
-      <div class="cult-waruga__content reveal">
+      <div class="cult-waruga__content">
         <span class="section-label">Ancient Heritage</span>
-        <h2>Amphitheatre</h2>
-        <p>The Amphitheatre is a majestic open-air stone structure — a cultural monument that stands as a silent
+        <h2 class="reveal reveal-delay-1">Amphitheatre</h2>
+        <p class="reveal reveal-delay-2">The Amphitheatre is a majestic open-air stone structure — a cultural monument
+          that stands as a silent
           sentinel of
           a
           civilization that revered both its ancestors and the natural world.</p>
-        <p>Our guided heritage tours explore the cultural significance of these remarkable monuments, connecting
+        <p class="reveal reveal-delay-3">Our guided heritage tours explore the cultural significance of these remarkable
+          monuments, connecting
           visitors
           with the spiritual beliefs, artistic traditions, and community values that have shaped Minahasa society for
           centuries.</p>
@@ -47,7 +49,7 @@ $navStyle = ""; ?>
       </div>
 
       <!-- Image column -->
-      <div class="cult-waruga__img-col reveal reveal-delay-2">
+      <div class="cult-waruga__img-col">
         <div class="cult-waruga__img-stack right-stack">
           <div class="cult-waruga__img-main">
             <img src="/assets/images/culture/amphitheatre.webp" style="aspect-ratio: 2 / 3;"
@@ -63,15 +65,16 @@ $navStyle = ""; ?>
   <!-- ECHOES OF MINAHASA — Cards + Gallery -->
   <section class="cult-echoes" id="echoes-of-minahasa">
     <div class="cult-echoes__inner">
-      <div class="cult-echoes__header reveal">
+      <div class="cult-echoes__header">
         <span class="section-label">Art Exhibition by WCL</span>
-        <h2>Echoes of Minahasa:<br>From Forgotten to Reborn</h2>
-        <p>A groundbreaking art exhibition by the Wallace Conservation Licoupang — celebrating the masterpieces of
+        <h2 class="reveal reveal-delay-1">Echoes of Minahasa:<br>From Forgotten to Reborn</h2>
+        <p class="reveal reveal-delay-2">A groundbreaking art exhibition by the Wallace Conservation Licoupang —
+          celebrating the masterpieces of
           Minahasa culture that time nearly erased.</p>
       </div>
 
       <div class="cult-echoes__grid">
-        <div class="cult-echoes__card reveal" data-num="01">
+        <div class="cult-echoes__card reveal reveal-delay-3" data-num="01">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, #dc2626, var(--savanna-gold));">
             <i class="fas fa-masks-theater"></i>
@@ -81,7 +84,7 @@ $navStyle = ""; ?>
             powerful tradition is being revived and celebrated as a living art form.</p>
         </div>
 
-        <div class="cult-echoes__card reveal reveal-delay-1" data-num="02">
+        <div class="cult-echoes__card reveal reveal-delay-4" data-num="02">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--savanna-gold), #b8860b);">
             <i class="fas fa-scroll"></i>
@@ -91,7 +94,7 @@ $navStyle = ""; ?>
             wisdom, social status, and spiritual protection.</p>
         </div>
 
-        <div class="cult-echoes__card reveal reveal-delay-2" data-num="03">
+        <div class="cult-echoes__card reveal reveal-delay-5" data-num="03">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--oceanic-turquoise), var(--deep-sea));">
             <i class="fas fa-palette"></i>
@@ -103,7 +106,7 @@ $navStyle = ""; ?>
       </div>
 
       <!-- Image Gallery Slider -->
-      <div class="swiper cult-echoes-swiper reveal" style="margin-top: 4rem;">
+      <div class="swiper cult-echoes-swiper" style="margin-top: 4rem;">
         <div class="swiper-wrapper">
           <?php
           $galleryImages = [
