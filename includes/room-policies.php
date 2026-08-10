@@ -14,8 +14,8 @@ $policyExtra  = $policyExtra  ?? '';
 <section class="section-lg section-bg-white">
   <div class="container">
     <div class="grid-2">
-      <div class="reveal" style="padding:2.5rem;background:var(--earthy-sand);">
-        <h3 style="margin-bottom:1.25rem;"><i class="fas fa-file-contract"
+      <div style="padding:2.5rem;background:var(--earthy-sand);">
+        <h3 class="reveal reveal-delay-1" style="margin-bottom:1.25rem;"><i class="fas fa-file-contract"
             style="color:<?= $policyAccent ?>;margin-right:8px;"></i>Terms of Service</h3>
         <ul style="color:var(--slate);font-size:0.9rem;line-height:2;list-style:none;">
           <li>✦ Check-in time: 14:00 | Check-out time: 12:00</li>
@@ -32,8 +32,8 @@ $policyExtra  = $policyExtra  ?? '';
               Terms & Conditions →</a></li>
         </ul>
       </div>
-      <div class="reveal reveal-delay-1" style="padding:2.5rem;background:var(--earthy-sand);">
-        <h3 style="margin-bottom:1.25rem;"><i class="fas fa-shield-halved"
+      <div style="padding:2.5rem;background:var(--earthy-sand);">
+        <h3 class="reveal reveal-delay-1" style="margin-bottom:1.25rem;"><i class="fas fa-shield-halved"
             style="color:<?= $policyAccent ?>;margin-right:8px;"></i>Policy</h3>
         <ul style="color:var(--slate);font-size:0.9rem;line-height:2;list-style:none;">
           <li>✦ 50% non-refundable deposit required to secure booking</li>

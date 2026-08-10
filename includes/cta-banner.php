@@ -16,10 +16,10 @@ $ctaLink     = $ctaLink     ?? 'contact.php';
 $ctaGradient = $ctaGradient ?? 'linear-gradient(135deg, var(--oceanic-turquoise), var(--deep-sea))';
 ?>
 <section class="section cta-banner" style="background:<?= $ctaGradient ?>;">
-  <div class="container reveal">
-    <h2 class="cta-banner__title"><?= $ctaTitle ?></h2>
-    <p class="cta-banner__text"><?= $ctaText ?></p>
-    <a href="<?= $ctaLink ?>" class="btn-cta-outline cta-banner__link">
+  <div class="container">
+    <h2 class="cta-banner__title reveal reveal-delay-1"><?= $ctaTitle ?></h2>
+    <p class="cta-banner__text reveal reveal-delay-2"><?= $ctaText ?></p>
+    <a href="<?= $ctaLink ?>" class="btn-cta-outline cta-banner__link reveal reveal-delay-3">
       <?= $ctaLabel ?> <i class="fas fa-arrow-right"></i>
     </a>
   </div>
