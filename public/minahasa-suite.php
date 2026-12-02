@@ -18,10 +18,10 @@ $navStyle = ""; ?>
 
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Gallery</span>
-        <h2>The Crown Jewel of The Pulisan</h2>
+      <div class="section-header"><span class="section-label">Gallery</span>
+        <h2 class="reveal reveal-delay-1">The Crown Jewel of The Pulisan</h2>
       </div>
-      <div class="gallery-grid reveal">
+      <div class="gallery-grid">
         <div class="gallery-item"><img src="/assets/images/the-pulisan/minahasa-suite/minahasa-suite-bedroom.webp" alt="Minahasa Suite Master Bedroom"></div>
         <div class="gallery-item"><img src="/assets/images/the-pulisan/minahasa-suite/minahasa-suite-bedroom2.webp" alt="Minahasa Suite Elegant Bedding"></div>
         <div class="gallery-item"><img src="/assets/images/the-pulisan/minahasa-suite/minahasa-suite-living-room.webp" alt="Minahasa Suite Living Room"></div>
@@ -37,9 +37,9 @@ $navStyle = ""; ?>
   <section class="section-lg section-bg-sand">
     <div class="container">
       <div class="split-section">
-        <div class="reveal"><span class="section-label">What's Included</span>
-          <h2>The Ultimate Pulisanbay Experience</h2>
-          <p style="color:var(--slate);margin-bottom:2rem;">The Minahasa Suite is our most prestigious accommodation —
+        <div><span class="section-label">What's Included</span>
+          <h2 class="reveal reveal-delay-1">The Ultimate Pulisanbay Experience</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:2rem;">The Minahasa Suite is our most prestigious accommodation —
             every detail curated for the discerning traveler.</p>
           <div class="feature-item">
             <div class="feature-icon feature-icon--hollow"><i class="fas fa-bed"></i></div>
@@ -103,7 +103,7 @@ $navStyle = ""; ?>
             <span class="toggle-label">More...</span>
           </button>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div>
           <div class="section-img" style="box-shadow:var(--shadow-lg);"><img
               src="/assets/images/the-pulisan/minahasa-suite/minahasa-suite-bedroom.webp" alt="Minahasa Suite Cozy Stay" class="img-cover"
               style="height:560px;"></div>

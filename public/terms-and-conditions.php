@@ -126,7 +126,11 @@ $navStyle = "";
     <div class="hero-bg" style="background-image: url('/assets/images/tnc-hero.webp'); background-position: 50% 30%;">
     </div>
     <div class="hero-content" style="margin-top: 3rem;">
-      <h1 class="reveal">Terms & Conditions</h1>
+  <section class="hero" style="height: 50dvh; min-height: 300px;">
+    <div class="hero-bg" style="background-image: url('/assets/images/tnc-hero.webp'); background-position: 50% 30%;">
+    </div>
+    <div class="hero-content" style="margin-top: 3rem;">
+      <h1 class="reveal reveal-delay-1">Terms & Conditions</h1>
       <p class="reveal reveal-delay-2">Policies and guidelines for your stay at The Pulisan Resort.</p>
     </div>
   </section>
@@ -134,13 +138,13 @@ $navStyle = "";
   <section class="tnc-section section-bg-white">
     <div class="container container-sm">
       <div class="tnc-content">
-        <p class="reveal">Welcome to The Pulisan. These terms and conditions apply to all room types and services
+        <p>Welcome to The Pulisan. These terms and conditions apply to all room types and services
           offered at our
           resort. By making a reservation, you agree to comply with the following policies.</p>
 
         <div class="tnc-toc">
-          <p class="toc-title reveal reveal-delay-1">Table of Contents</p>
-          <ul class="reveal reveal-delay-2">
+          <p class="toc-title">Table of Contents</p>
+          <ul>
             <li><a href="#room-rate">Room Rate Inclusions</a></li>
             <li><a href="#check-in-out">Check-In and Check-Out Policy</a></li>
             <li><a href="#reservation">Reservation Policy</a></li>
@@ -157,7 +161,7 @@ $navStyle = "";
           </ul>
         </div>
 
-        <h2 id="room-rate">Room Rate Inclusions</h2>
+        <h2 class="reveal reveal-delay-1" id="room-rate">Room Rate Inclusions</h2>
         <ul>
           <li>Government tax and service charge</li>
           <li>Breakfast, lunch, and dinner for 2 persons</li>
@@ -172,10 +176,10 @@ $navStyle = "";
             Conditions Apply</p>
         </blockquote>
 
-        <h2 id="check-in-out">Check-In and Check-Out Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="check-in-out">Check-In and Check-Out Policy</h2>
         <p>Our standard check-in time starts from 14:00, and check-out is at noon.</p>
 
-        <h2 id="reservation">Reservation Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="reservation">Reservation Policy</h2>
         <p>We welcome guests to our resort by reservation only. Please note the following:</p>
         <ul>
           <li><strong>Advance Booking Required:</strong> All reservations must be made at least two weeks before
@@ -184,7 +188,7 @@ $navStyle = "";
             interested in site surveys or inspections.</li>
         </ul>
 
-        <h2 id="food-allergies">Food Allergies and Dietary Restrictions Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="food-allergies">Food Allergies and Dietary Restrictions Policy</h2>
         <p>We prioritise your health and comfort. Please inform us of any food allergies or dietary restrictions when
           making your booking. This enables us to tailor your meals to meet your needs.</p>
         <blockquote>
@@ -194,20 +198,20 @@ $navStyle = "";
           </p>
         </blockquote>
 
-        <h2 id="season-policy">High and Peak Season Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="season-policy">High and Peak Season Policy</h2>
         <p>A 20% surcharge applies from July to September, and from the 25th of December to the 5th of January.
           Reservations must be made at least 30 days in advance *subject to availability.</p>
 
-        <h2 id="group-policy">Group Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="group-policy">Group Policy</h2>
         <p>Available for a booking with a minimum of 7 rooms of up to 14 persons, with a minimum stay of 5 nights. For
           inquiries, please email us at <a href="mailto:inquiry@thepulisan.com">inquiry@thepulisan.com</a>, or fill out
           our <a href="/contact">inquiry form</a>.</p>
 
-        <h2 id="minimum-stay">Minimum Stay Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="minimum-stay">Minimum Stay Policy</h2>
         <p>A minimum stay of 3 nights is required during the Christmas and New Year period (December 20—January 5). No
           check-in or check-out is allowed on December 25th and 31st.</p>
 
-        <h2 id="additional-person">Additional Person Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="additional-person">Additional Person Policy</h2>
         <p>Maximum of 1 person additional per room:</p>
         <ul>
           <li>Without an extra bed (sharing the existing bed) is IDR 675,000 net/night *rate is valid until the 31st of
@@ -216,7 +220,7 @@ $navStyle = "";
             March</li>
         </ul>
 
-        <h2 id="child-policy">Child Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="child-policy">Child Policy</h2>
         <p>Up to 2 children per room:</p>
         <ul>
           <li>Infants up to 6 years old are free of charge when sharing the bed with parents.</li>
@@ -225,7 +229,7 @@ $navStyle = "";
           </li>
         </ul>
 
-        <h2 id="deposit-change">Deposit & Date Change Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="deposit-change">Deposit & Date Change Policy</h2>
         <ol>
           <li>At least a 50% non-refundable deposit is required before the cut-off date stated in the invoice after the
             reservation is confirmed to secure the booking.</li>
@@ -235,7 +239,7 @@ $navStyle = "";
             Only one change of arrival date is permitted, subject to availability on the new requested date.</li>
         </ol>
 
-        <h2 id="cancellation">Cancellation Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="cancellation">Cancellation Policy</h2>
         <p>We are a small resort operation; therefore, short-notice cancellations will affect us. Our Cancellation
           Policy is as follows:</p>
         <ol>
@@ -249,7 +253,7 @@ $navStyle = "";
             before the arrival date, including no-shows or early check-outs, which are subject to full charge.</li>
         </ol>
 
-        <h2 id="submission">Reservation Submission and Policy</h2>
+        <h2 class="reveal reveal-delay-1" id="submission">Reservation Submission and Policy</h2>
         <ol>
           <li><strong>Reservation Submission:</strong> Fill out our <a href="/contact">inquiry form</a> or submit
             manually to The Pulisan
@@ -262,7 +266,7 @@ $navStyle = "";
             is mandatory, subject to availability at the time of the name change.</li>
         </ol>
 
-        <h2 id="day-use">Day Use Policy (08:00 – 16:00)</h2>
+        <h2 class="reveal reveal-delay-1" id="day-use">Day Use Policy (08:00 – 16:00)</h2>
         <ul>
           <li>Day-use is available by reservation only at IDR 350,000 net/person.
             <br><small>*It includes 1x snacks, free-flow mineral water, house coffee or tea, and the use of public

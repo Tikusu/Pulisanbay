@@ -15,10 +15,10 @@ $navStyle = "scrolled";
   <section class="section-lg section-bg-white" style="padding-bottom:4rem;">
     <div class="container">
       <div class="split-section" style="gap:5rem;">
-        <div class="reveal">
+        <div>
           <span class="section-label">Get in Touch</span>
-          <h2 style="margin-bottom:1.5rem;">Begin Your Journey<br>to Pulisanbay</h2>
-          <p style="color:var(--slate);margin-bottom:2rem;">Whether you're planning a getaway, interested in our
+          <h2 class="reveal reveal-delay-1" style="margin-bottom:1.5rem;">Begin Your Journey<br>to Pulisanbay</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:2rem;">Whether you're planning a getaway, interested in our
             conservation programs, or simply curious about life at the edge of the Coral Triangle — we'd love to hear
             from you. Fill out the form and our team will respond within 24 hours.</p>
           <div class="feature-item">
@@ -45,7 +45,7 @@ $navStyle = "scrolled";
             </div>
           </div>
         </div>
-        <div class="reveal reveal-delay-1">
+        <div>
           <div style="background:var(--earthy-sand);padding:2.5rem;">
             <h3 style="margin-bottom:0.5rem;">Inquiry Form</h3>
             <p style="color:var(--slate);font-size:0.9rem;margin-bottom:2rem;">All fields are required</p>
@@ -63,7 +63,7 @@ $navStyle = "scrolled";
                   name="whatsapp" placeholder="+62 812 3456 7890" required></div>
               <div class="form-group"><label for="message">Message</label><textarea id="message" name="message"
                   placeholder="Tell us about your plans or questions..." required></textarea></div>
-              <button type="submit" class="btn-cta-dark"
+              <button type="submit" class="btn-cta-dark reveal reveal-delay-3"
                 style="width:100%;justify-content:center;font-size:1rem;padding:0.9rem 2rem;" id="submitBtn"><span
                   id="btnText">Send Inquiry</span> <i class="fas fa-paper-plane"></i></button>
             </form>

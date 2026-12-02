@@ -64,26 +64,26 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
       <div class="split-section" style="gap: 5rem; align-items: center;">
 
         <!-- Left: Text block -->
-        <div class="reveal" style="flex: 1.1;">
+        <div style="flex: 1.1;">
           <span class="section-label" style="color: var(--savanna-gold);">Work With Us</span>
-          <h1 style="color: var(--white); font-size: clamp(2.4rem, 4.5vw, 3.6rem); margin-bottom: 1.5rem; line-height: 1.15;">
+          <h1 class="reveal reveal-delay-1" style="color: var(--white); font-size: clamp(2.4rem, 4.5vw, 3.6rem); margin-bottom: 1.5rem; line-height: 1.15;">
             Shape the Future of<br>Regenerative Tourism
           </h1>
-          <p style="color: rgba(255,255,255,0.75); font-size: 1.1rem; line-height: 1.8; max-width: 520px; margin-bottom: 2.5rem;">
+          <p class="reveal reveal-delay-2" style="color: rgba(255,255,255,0.75); font-size: 1.1rem; line-height: 1.8; max-width: 520px; margin-bottom: 2.5rem;">
             At Pulisanbay, every role is a contribution to something larger — the restoration of the Coral Triangle, the empowerment of local communities, and the creation of truly conscious travel experiences at the edge of the world.
           </p>
           <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-            <button onclick="scrollToForm()" class="btn-cta" style="font-size: 1rem; padding: 0.85rem 2.25rem;">
+            <button onclick="scrollToForm()" class="btn-cta reveal reveal-delay-3" style="font-size: 1rem; padding: 0.85rem 2.25rem;">
               Apply Now <i class="fas fa-arrow-down"></i>
             </button>
-            <a href="#open-positions" class="btn-cta-outline" style="font-size: 1rem; padding: 0.85rem 2rem;">
+            <a href="#open-positions" class="btn-cta-outline reveal reveal-delay-3" style="font-size: 1rem; padding: 0.85rem 2rem;">
               See Open Positions
             </a>
           </div>
         </div>
 
         <!-- Right: Stat Pillars -->
-        <div class="reveal reveal-delay-1" style="flex: 0.9; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+        <div style="flex: 0.9; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
           <div style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 2rem; text-align:center; backdrop-filter: blur(4px);">
             <div style="font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 500; color: var(--savanna-gold); line-height:1;">∞</div>
             <p style="color: rgba(255,255,255,0.65); font-size: 0.85rem; margin-top: 0.5rem; text-transform: uppercase; letter-spacing: 0.1em;">Room to Grow</p>
@@ -105,7 +105,7 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
       </div>
 
       <!-- Values row -->
-      <div class="reveal" style="margin-top: 5rem; display: flex; gap: 2.5rem; flex-wrap: wrap; padding-top: 3rem; border-top: 1px solid rgba(255,255,255,0.08);">
+      <div style="margin-top: 5rem; display: flex; gap: 2.5rem; flex-wrap: wrap; padding-top: 3rem; border-top: 1px solid rgba(255,255,255,0.08);">
         <div style="display:flex; align-items:center; gap: 0.85rem; color: rgba(255,255,255,0.6); font-size: 0.9rem;">
           <i class="fas fa-leaf" style="color: var(--savanna-gold);"></i> Regenerative Mission
         </div>
@@ -132,10 +132,10 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
   <section class="section-lg section-bg-white" id="open-positions">
     <div class="container">
 
-      <div class="reveal" style="max-width: 640px; margin-bottom: 0.5rem;">
+      <div style="max-width: 640px; margin-bottom: 0.5rem;">
         <span class="section-label">Open Positions</span>
-        <h2 style="margin-bottom: 1rem;">Current Opportunities</h2>
-        <p style="color: var(--slate); line-height: 1.75;">
+        <h2 class="reveal reveal-delay-1" style="margin-bottom: 1rem;">Current Opportunities</h2>
+        <p class="reveal reveal-delay-2" style="color: var(--slate); line-height: 1.75;">
           We are always seeking passionate, talented individuals who share our vision for regenerative tourism. Each role at Pulisanbay is an invitation to make a real difference.
         </p>
       </div>
@@ -143,7 +143,7 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
       <?php if (!empty($availableJobs)): ?>
         <div class="jobs-grid">
           <?php foreach ($availableJobs as $job): ?>
-            <div class="job-card reveal">
+            <div class="job-card">
               <span class="job-card__dept">
                 <i class="fas fa-tag" style="margin-right: 4px; font-size:0.65rem;"></i>
                 <?= htmlspecialchars($job['department']) ?>
@@ -156,7 +156,7 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
 
       <?php else: ?>
         <!-- Empty state: no available positions -->
-        <div class="jobs-empty-state reveal">
+        <div class="jobs-empty-state">
           <div class="jobs-empty-state__icon">
             <i class="fas fa-binoculars"></i>
           </div>
@@ -182,10 +182,10 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
       <div class="split-section" style="gap: 5rem; align-items: flex-start;">
 
         <!-- Left: Intro copy -->
-        <div class="reveal" style="flex: 0.9;">
+        <div style="flex: 0.9;">
           <span class="section-label">Join the Team</span>
-          <h2 style="margin-bottom: 1.5rem;">Tell Us<br>About Yourself</h2>
-          <p style="color: var(--slate); line-height: 1.8; margin-bottom: 2rem;">
+          <h2 class="reveal reveal-delay-1" style="margin-bottom: 1.5rem;">Tell Us<br>About Yourself</h2>
+          <p class="reveal reveal-delay-2" style="color: var(--slate); line-height: 1.8; margin-bottom: 2rem;">
             Whether you are applying for a listed role or submitting an open application for future consideration, we'd love to hear from you. Fill out the form and our HR team will review your application carefully.
           </p>
 
@@ -206,7 +206,7 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
         </div>
 
         <!-- Right: Form -->
-        <div class="reveal reveal-delay-1" style="flex: 1.1;">
+        <div style="flex: 1.1;">
           <div class="careers-form-container">
             <h3 style="margin-bottom: 0.4rem;">Application Form</h3>
             <p style="color: var(--slate); font-size: 0.9rem; margin-bottom: 2.25rem;">All fields are required</p>
@@ -275,7 +275,7 @@ if (!empty($supabaseUrl) && !empty($supabaseKey)) {
 
               </div><!-- end .careers-form-grid -->
 
-              <button type="submit" class="btn-cta-dark" id="submitBtn"
+              <button type="submit" class="btn-cta-dark reveal reveal-delay-3" id="submitBtn"
                 style="width:100%; justify-content:center; font-size:1rem; padding: 1rem 2rem; margin-top: 0.5rem;">
                 <span id="btnText">Submit Application</span>
                 <i class="fas fa-paper-plane"></i>

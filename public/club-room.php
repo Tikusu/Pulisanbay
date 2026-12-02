@@ -18,10 +18,10 @@ $navStyle = ""; ?>
 
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Gallery</span>
-        <h2>A Space Designed for Serenity</h2>
+      <div class="section-header"><span class="section-label">Gallery</span>
+        <h2 class="reveal reveal-delay-1">A Space Designed for Serenity</h2>
       </div>
-      <div class="gallery-grid reveal">
+      <div class="gallery-grid">
         <div class="gallery-item"><img src="/assets/images/the-pulisan/club-room/club-room-bed.webp" alt="Club Room King Bed"></div>
         <div class="gallery-item"><img src="/assets/images/the-pulisan/club-room/club-room-bed2.webp" alt="Club Room Comfortable Bedding"></div>
         <div class="gallery-item"><img src="/assets/images/the-pulisan/club-room/club-room-bed3.webp" alt="Club Room Cozy Bedroom"></div>
@@ -37,9 +37,9 @@ $navStyle = ""; ?>
   <section class="section-lg section-bg-sand">
     <div class="container">
       <div class="split-section">
-        <div class="reveal inclusions--teal"><span class="section-label">What's Included</span>
-          <h2>Your Stay Includes</h2>
-          <p style="color:var(--slate);margin-bottom:2rem;">Every Club Room reservation comes with everything you need
+        <div class="inclusions--teal"><span class="section-label">What's Included</span>
+          <h2 class="reveal reveal-delay-1">Your Stay Includes</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:2rem;">Every Club Room reservation comes with everything you need
             for a comfortable, enriching stay at Pulisanbay.</p>
           <div class="feature-item">
             <div class="feature-icon feature-icon--hollow"><i class="fas fa-bed"></i></div>
@@ -87,7 +87,7 @@ $navStyle = ""; ?>
             <span class="toggle-label">More...</span>
           </button>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div>
           <div class="section-img" style="box-shadow:var(--shadow-lg);"><img src="/assets/images/the-pulisan/club-room/club-room-bed3.webp"
               alt="Club Room Cozy Stay" class="img-cover" style="height:500px;"></div>
         </div>
