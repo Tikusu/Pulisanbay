@@ -5,7 +5,8 @@ $navStyle = ""; ?>
 <html lang="en">
 
 <head><?php include __DIR__ . '/../includes/head.php'; ?>
-  <link rel="stylesheet" href="/assets/<?= $isProd ? 'dist/css/culture-enhanced.min.css' : 'css/culture-enhanced.css' ?>" />
+  <link rel="stylesheet"
+    href="/assets/<?= $isProd ? 'dist/css/culture-enhanced.min.css' : 'css/culture-enhanced.css' ?>" />
 </head>
 
 <body>
@@ -19,13 +20,14 @@ $navStyle = ""; ?>
 
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Current Development</span>
-        <h2>Infrastructure Development</h2>
-        <p>The KEK Likupang Special Economic Zone is advancing steadily — with careful attention to environmental
+      <div class="section-header"><span class="section-label">Current Development</span>
+        <h2 class="reveal reveal-delay-1">Infrastructure Development</h2>
+        <p class="reveal reveal-delay-2">The KEK Likupang Special Economic Zone is advancing steadily — with careful
+          attention to environmental
           integration at every stage.</p>
       </div>
-      <div class="grid-2 reveal">
-        <div class="card" style="border-top: 3px solid var(--oceanic-turquoise);">
+      <div class="grid-2">
+        <div class="reveal reveal-delay-2 card" style="border-top: 3px solid var(--oceanic-turquoise);">
           <div class="card-body" style="padding:2.5rem;">
             <div style="display:flex;align-items:center;gap:12px;margin-bottom:1.25rem;">
               <div
@@ -44,7 +46,7 @@ $navStyle = ""; ?>
             </div> -->
           </div>
         </div>
-        <div class="card reveal-delay-1" style="border-top: 3px solid var(--forest-green);">
+        <div class="reveal reveal-delay-2 card" style="border-top: 3px solid var(--forest-green);">
           <div class="card-body" style="padding:2.5rem;">
             <div style="display:flex;align-items:center;gap:12px;margin-bottom:1.25rem;">
               <div
@@ -57,7 +59,7 @@ $navStyle = ""; ?>
               water, and telecommunications.</p>
           </div>
         </div>
-        <div class="card" style="border-top: 3px solid var(--savanna-gold);">
+        <div class="reveal reveal-delay-2 card" style="border-top: 3px solid var(--savanna-gold);">
           <div class="card-body" style="padding:2.5rem;">
             <div style="display:flex;align-items:center;gap:12px;margin-bottom:1.25rem;">
               <div
@@ -76,7 +78,7 @@ $navStyle = ""; ?>
             </div> -->
           </div>
         </div>
-        <div class="card reveal-delay-1" style="border-top: 3px solid #7C3AED;">
+        <div class="reveal reveal-delay-2 card" style="border-top: 3px solid #7C3AED;">
           <div class="card-body" style="padding:2.5rem;">
             <div style="display:flex;align-items:center;gap:12px;margin-bottom:1.25rem;">
               <div
@@ -101,27 +103,29 @@ $navStyle = ""; ?>
 
   <section class="section-lg" style="padding-bottom: 2rem;">
     <div class="container">
-      <div class="section-header reveal" style="margin-bottom: 2rem;">
+      <div class="section-header" style="margin-bottom: 2rem;">
         <span class="section-label">Master Plan</span>
-        <h2>Development Area Plan</h2>
-        <p>A comprehensive overview of the planned infrastructure and facilities across the Pulisanbay landscape.</p>
+        <h2 class="reveal reveal-delay-1">Development Area Plan</h2>
+        <p class="reveal reveal-delay-2">A comprehensive overview of the planned infrastructure and facilities across
+          the Pulisanbay landscape.</p>
       </div>
     </div>
   </section>
 
-  <div class="reveal" style="width: 100%; line-height: 0;">
-    <img src="/assets/images/development/pulisanbay-development-area-plan.webp" alt="Pulisanbay Development Area Plan" style="width: 100%; height: auto; display: block;">
+  <div style="width: 100%; line-height: 0;">
+    <img src="/assets/images/development/pulisanbay-development-area-plan.webp" alt="Pulisanbay Development Area Plan"
+      style="width: 100%; height: auto; display: block;">
   </div>
 
   <section class="section-lg section-bg-dark">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label" style="color:var(--savanna-gold);">Looking
+      <div class="section-header"><span class="section-label" style="color:var(--savanna-gold);">Looking
           Ahead</span>
-        <h2>Long-Term Vision</h2>
-        <p>Beyond what stands today lies a bold vision for the future.</p>
+        <h2 class="reveal reveal-delay-1">Long-Term Vision</h2>
+        <p class="reveal reveal-delay-2">Beyond what stands today lies a bold vision for the future.</p>
       </div>
-      <div class="grid-3 reveal">
-        <div class="cult-echoes__card" data-num="01">
+      <div class="grid-3">
+        <div class="cult-echoes__card reveal reveal-delay-3" data-num="01">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--oceanic-turquoise), var(--deep-sea));">
             <i class="fas fa-ship"></i>
@@ -129,7 +133,7 @@ $navStyle = ""; ?>
           <h3>International Marina</h3>
           <p>A state-of-the-art marina welcoming international yachts and vessels.</p>
         </div>
-        <div class="cult-echoes__card reveal-delay-1" data-num="02">
+        <div class="cult-echoes__card  reveal reveal-delay-4" data-num="02">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--forest-green), #22c55e);">
             <i class="fas fa-horse"></i>
@@ -137,7 +141,7 @@ $navStyle = ""; ?>
           <h3>Sports &amp; Equestrian</h3>
           <p>An integrated sports complex with equestrian facilities and fitness centers.</p>
         </div>
-        <div class="cult-echoes__card reveal-delay-2" data-num="03">
+        <div class="cult-echoes__card  reveal reveal-delay-5" data-num="03">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--savanna-gold), #b8860b);">
             <i class="fas fa-people-roof"></i>

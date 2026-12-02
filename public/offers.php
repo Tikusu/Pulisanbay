@@ -22,15 +22,15 @@ $navStyle = "";
   <!-- RENT-A-RESORT -->
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Exclusive</span>
-        <h2>Rent-A-Resort</h2>
-        <p>The Pulisan is a private retreat designed for small and intimate gatherings, offering an exclusive experience
+        <h2 class="reveal reveal-delay-1">Rent-A-Resort</h2>
+        <p class="reveal reveal-delay-2">The Pulisan is a private retreat designed for small and intimate gatherings, offering an exclusive experience
           with only 11 available rooms.</p>
       </div>
 
       <div class="split-section" style="margin-top: 3rem;">
-        <div class="reveal">
+        <div>
           <h3 style="margin-bottom:2rem;">Package Details</h3>
           <div class="feature-item">
             <div class="feature-icon"><i class="fas fa-home"></i></div>
@@ -57,8 +57,7 @@ $navStyle = "";
             </div>
           </div>
         </div>
-        <div class="reveal reveal-delay-1"
-          style="padding:2.5rem;background:var(--earthy-sand);border-radius:var(--radius-lg);">
+        <div style="padding:2.5rem;background:var(--earthy-sand);border-radius:var(--radius-lg);">
           <h3 style="margin-bottom:1.25rem;"><i class="fas fa-file-contract"
               style="color:var(--oceanic-turquoise);margin-right:8px;"></i>Terms & Conditions</h3>
           <ul style="color:var(--slate);font-size:0.9rem;line-height:1.8;list-style:none;padding-left:0;">
@@ -92,22 +91,21 @@ $navStyle = "";
   <!-- RESORT PLUS -->
   <section class="section-lg section-bg-sand">
     <div class="container">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Culinary</span>
-        <h2>Resort Plus BBQ</h2>
-        <p>Indulge in a delightful BBQ experience starting at just IDR 450,000 nett per person!</p>
+        <h2 class="reveal reveal-delay-1">Resort Plus BBQ</h2>
+        <p class="reveal reveal-delay-2">Indulge in a delightful BBQ experience starting at just IDR 450,000 nett per person!</p>
       </div>
 
       <div class="split-section" style="margin-top: 3rem;">
-        <div class="reveal">
-          <p style="color:var(--slate);margin-bottom:2rem;font-size:1.1rem;line-height:1.6;">There’s no better way to
+        <div>
+          <p class="reveal reveal-delay-3" style="color:var(--slate);margin-bottom:2rem;font-size:1.1rem;line-height:1.6;">There’s no better way to
             wrap up your stay at Pulisan than by igniting a BBQ fire and enjoying the freshest local catch of the day
             under a starry sky.</p>
           <p style="color:var(--slate);font-style:italic;">*This exclusive service is reserved for our in-house guests.
           </p>
         </div>
-        <div class="reveal reveal-delay-1"
-          style="padding:2.5rem;background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);">
+        <div style="padding:2.5rem;background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);">
           <h3 style="margin-bottom:1.25rem;"><i class="fas fa-file-contract"
               style="color:var(--oceanic-turquoise);margin-right:8px;"></i>Terms & Conditions</h3>
           <ul style="color:var(--slate);font-size:0.9rem;line-height:1.8;list-style:none;padding-left:0;">

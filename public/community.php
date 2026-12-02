@@ -5,7 +5,8 @@ $navStyle = ""; ?>
 <html lang="en">
 
 <head><?php include __DIR__ . '/../includes/head.php'; ?>
-  <link rel="stylesheet" href="/assets/<?= $isProd ? 'dist/css/culture-enhanced.min.css' : 'css/culture-enhanced.css' ?>" />
+  <link rel="stylesheet"
+    href="/assets/<?= $isProd ? 'dist/css/culture-enhanced.min.css' : 'css/culture-enhanced.css' ?>" />
 </head>
 
 <body>
@@ -20,24 +21,27 @@ $navStyle = ""; ?>
   <section class="section-lg section-bg-white">
     <div class="container">
       <div class="split-section">
-        <div class="reveal"><span class="section-label">Local Empowerment</span>
-          <h2>Prosperity Through Partnership</h2>
-          <p style="color:var(--slate);margin-bottom:1.5rem;">At Pulisanbay, we believe that true regenerative tourism
+        <div><span class="section-label">Local Empowerment</span>
+          <h2 class="reveal reveal-delay-1" style="margin-bottom:0.5rem;">Prosperity Through Partnership</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:1rem;">At Pulisanbay, we believe
+            that true regenerative tourism
             must uplift the communities that make it possible. Our development is anchored in the three villages —
             <strong>Desa Marinsow</strong>, <strong>Kinunang</strong>, and <strong>Pulisan</strong>.
           </p>
-          <p style="color:var(--slate);margin-bottom:2rem;">Through employment, training, and partnerships, we ensure
+          <p class="reveal reveal-delay-3" style="color:var(--slate);margin-bottom:2rem;">Through employment, training,
+            and partnerships, we ensure
             that the benefits of tourism flow directly to the people who have been the stewards of this land for
             generations.</p>
-          <div
+          <div class="reveal reveal-delay-4"
             style="display:inline-flex;align-items:center;gap:1rem;padding:1.25rem 2rem;background:linear-gradient(135deg,var(--oceanic-turquoise),var(--deep-sea));color:var(--white);">
             <span style="font-size:3rem;font-family:'Cormorant Garamond',serif;font-weight:600;">90%</span><span
               style="font-size:0.95rem;line-height:1.3;">of all employees<br>are local residents</span>
           </div>
         </div>
-        <div class="reveal reveal-delay-2">
-          <div class="section-img" style="box-shadow:var(--shadow-lg);"><img src="/assets/images/community/community.webp"
-              alt="Local Community" class="img-cover" style="height:460px;"></div>
+        <div>
+          <div class="section-img" style="box-shadow:var(--shadow-lg);"><img
+              src="/assets/images/community/community.webp" alt="Local Community" class="img-cover"
+              style="height:460px;"></div>
         </div>
       </div>
     </div>
@@ -45,22 +49,23 @@ $navStyle = ""; ?>
 
   <section class="section-lg section-bg-sand">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Our Initiatives</span>
-        <h2>Building Futures Together</h2>
+      <div class="section-header"><span class="section-label">Our Initiatives</span>
+        <h2 class="reveal reveal-delay-1">Building Futures Together</h2>
       </div>
-      <div class="grid-2 reveal">
-        <div class="card reveal-delay-1">
+      <div class="grid-2">
+        <div class="reveal reveal-delay-2 card">
           <div class="card-body" style="padding:2.5rem;">
             <div
               style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--forest-green),#22C55E);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;">
               <i class="fas fa-binoculars" style="color:var(--white);font-size:1.2rem;"></i>
             </div>
             <h3>Local Ranger Training</h3>
-            <p style="color:var(--slate);">We train local villagers as certified nature rangers and conservation guides
+            <p style="color:var(--slate);">We train local villagers as certified nature rangers and conservation
+              guides
               — transforming community members into environmental stewards.</p>
           </div>
         </div>
-        <div class="card reveal-delay-2">
+        <div class="reveal reveal-delay-3 card">
           <div class="card-body" style="padding:2.5rem;">
             <div
               style="width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--savanna-gold),#B8860B);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;">
@@ -77,12 +82,12 @@ $navStyle = ""; ?>
 
   <section class="section-lg section-bg-dark">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label" style="color:var(--savanna-gold);">Partner
+      <div class="section-header"><span class="section-label" style="color:var(--savanna-gold);">Partner
           Villages</span>
-        <h2>The Heart of Pulisanbay</h2>
+        <h2 class="reveal reveal-delay-1">The Heart of Pulisanbay</h2>
       </div>
-      <div class="grid-3 reveal">
-        <div class="cult-echoes__card" style="text-align: center;">
+      <div class="grid-3">
+        <div class="cult-echoes__card reveal reveal-delay-2" style="text-align: center;">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--oceanic-turquoise), var(--deep-sea)); display: block; margin: 0 auto 1rem;">
             <i class="fas fa-home"></i>
@@ -90,7 +95,7 @@ $navStyle = ""; ?>
           <h3>Desa Marinsow</h3>
           <p>The welcoming gateway village — home to our homestay families and local staff.</p>
         </div>
-        <div class="cult-echoes__card reveal-delay-1" style="text-align: center;">
+        <div class="cult-echoes__card reveal reveal-delay-3" style="text-align: center;">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--savanna-gold), #b8860b); display: block; margin: 0 auto 1rem;">
             <i class="fas fa-anchor"></i>
@@ -98,7 +103,7 @@ $navStyle = ""; ?>
           <h3>Kinunang</h3>
           <p>A fishing village whose sustainable practices inspire our sea-to-table philosophy.</p>
         </div>
-        <div class="cult-echoes__card reveal-delay-2" style="text-align: center;">
+        <div class="cult-echoes__card reveal reveal-delay-4" style="text-align: center;">
           <div class="cult-echoes__icon"
             style="background-image: linear-gradient(135deg, var(--forest-green), #22c55e); display: block; margin: 0 auto 1rem;">
             <i class="fas fa-mountain"></i>

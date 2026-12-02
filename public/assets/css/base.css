@@ -51,15 +51,15 @@ h5 {
   opacity: 0;
   transform: translateY(40px);
   transition:
-    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 1.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .reveal.revealed {
   opacity: 1;
   transform: translateY(0);
 }
 .reveal-delay-1 {
-  transition-delay: 0.15s;
+  transition-delay: 0.1s;
 }
 .reveal-delay-2 {
   transition-delay: 0.3s;
@@ -69,4 +69,10 @@ h5 {
 }
 .reveal-delay-4 {
   transition-delay: 0.6s;
+}
+.reveal-delay-5 {
+  transition-delay: 0.75s;
+}
+.reveal-delay-6 {
+  transition-delay: 0.9s;
 }

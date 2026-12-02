@@ -26,10 +26,10 @@ $navStyle = "";
   <!-- VIDEO PROFILE -->
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Watch</span>
-        <h2>Video Profile SEZ Likupang</h2>
+      <div class="section-header"><span class="section-label">Watch</span>
+        <h2 class="reveal reveal-delay-1">Video Profile SEZ Likupang</h2>
       </div>
-      <div class="reveal" style="max-width:900px;margin:0 auto;">
+      <div class="" style="max-width:900px;margin:0 auto;">
         <div class="video-wrapper">
           <iframe src="https://www.youtube.com/embed/RTjHOOJ4SFs?si=b17L4JVIeUzEIBfH" title="SEZ Likupang Video Profile"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -43,21 +43,24 @@ $navStyle = "";
   <section class="section-lg section-bg-sand">
     <div class="container">
       <div class="split-section">
-        <div class="reveal">
+        <div class="">
           <span class="section-label">Our Story</span>
-          <h2>A Dream Rooted in Devotion</h2>
-          <p style="color:var(--slate);margin-bottom:1.25rem;">Rooted in the vision of Sintesa Group founder Johnny
+          <h2 class="reveal reveal-delay-1" style="margin-bottom:1rem;">A Dream Rooted in Devotion</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:1rem;">Rooted in the vision of
+            Sintesa Group founder Johnny
             Widjaja, Minahasa Permai Resort Development was established in 1992 as a dream project to transform Pulisan
             Bay into a world-class eco-resort destination.</p>
-          <p style="color:var(--slate);margin-bottom:1.25rem;">When the 1998 monetary crisis forced the project to a
+          <p class="reveal reveal-delay-3" style="color:var(--slate);margin-bottom:1rem;">When the 1998 monetary
+            crisis forced the project to a
             halt, the dream never faded. In 2014, the vision was revisited and expanded into a revolutionary concept of
             <em>"sustainability through nature culture conservation"</em>.
           </p>
-          <p style="color:var(--slate);">In December 2019, the Government of Indonesia recognized this extraordinary
+          <p class="reveal reveal-delay-4" style="color:var(--slate);">In December 2019, the Government of Indonesia
+            recognized this extraordinary
             vision, granting it the title of <strong>Special Economic Zone</strong> and <strong>Super Priority
               Destination</strong>. The development is now known as KEK Likupang — Pulisanbay.</p>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div class="">
           <div class="section-img" style="position: relative; box-shadow:var(--shadow-lg); height: 100%;">
             <img src="/assets/images/about/johnny-widjaja.webp" alt="Johnny Widjaja" class="img-cover"
               style="height: 100%;">
@@ -79,7 +82,7 @@ $navStyle = "";
   <section class="section-lg section-bg-white">
     <div class="container">
       <div class="grid-2">
-        <div class="reveal" style="padding:2.5rem;background:var(--earthy-sand);">
+        <div class="reveal reveal-delay-2" style="padding:2.5rem;background:var(--earthy-sand);">
           <img src="/assets/images/logo/pulisanbay-logo-dark.webp" alt="Pulisanbay Logo"
             style="height: 56px; margin-bottom: 1.5rem; width: auto; object-fit: contain;">
           <h3 style="margin-bottom:1rem;">Our Vision</h3>
@@ -87,7 +90,7 @@ $navStyle = "";
             becomes a comfortable and safe place to live. We aspire to set the global standard (DPSP) for tourism that
             restores nature and empowers local communities, rather than exploiting them.</p>
         </div>
-        <div class="reveal reveal-delay-1" style="padding:2.5rem;background:var(--earthy-sand);">
+        <div class="reveal reveal-delay-4" style="padding:2.5rem;background:var(--earthy-sand);">
           <img src="/assets/images/logo/sez-logo-dark.webp" alt="SEZ Likupang Logo"
             style="height: 56px; margin-bottom: 1.5rem; width: auto; object-fit: contain;">
           <h3 style="margin-bottom:1rem;">Our Mission</h3>
@@ -102,11 +105,11 @@ $navStyle = "";
   <!-- SIX BIG IDEAS -->
   <section class="section-lg section-bg-sand">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Executive Summary</span>
-        <h2>Six Big Ideas</h2>
-        <p>The visionary pillars driving the development of the Pulisanbay ecosystem.</p>
+      <div class="section-header"><span class="section-label">Executive Summary</span>
+        <h2 class="reveal reveal-delay-1">Six Big Ideas</h2>
+        <p class="reveal reveal-delay-2">The visionary pillars driving the development of the Pulisanbay ecosystem.</p>
       </div>
-      <div class="grid-3 reveal">
+      <div class="grid-3">
         <div class="idea-card">
           <img class="idea-card__img" src="/assets/images/six-ideas/Marine%20Eco%20Tourism.webp"
             alt="Marine eco-Tourism" loading="lazy">
@@ -122,7 +125,7 @@ $navStyle = "";
             </div>
           </div>
         </div>
-        <div class="idea-card reveal-delay-1">
+        <div class="idea-card">
           <img class="idea-card__img" src="/assets/images/six-ideas/Resort%20Villas%20&amp;%20Hotels.webp"
             alt="Resort Villas &amp; Hotel" loading="lazy">
           <div class="idea-card__overlay-base"></div>
@@ -137,7 +140,7 @@ $navStyle = "";
             </div>
           </div>
         </div>
-        <div class="idea-card reveal-delay-2">
+        <div class="idea-card">
           <img class="idea-card__img" src="/assets/images/six-ideas/Sports%20Complex%20&amp;%20Equestrian.webp"
             alt="Sports Complex &amp; Equestrian" loading="lazy">
           <div class="idea-card__overlay-base"></div>
@@ -152,7 +155,7 @@ $navStyle = "";
             </div>
           </div>
         </div>
-        <div class="idea-card reveal-delay-1">
+        <div class="idea-card">
           <img class="idea-card__img" src="/assets/images/six-ideas/International%20Mice%20Events%20Venue.webp"
             alt="International MICE Events Venue" loading="lazy">
           <div class="idea-card__overlay-base"></div>
@@ -167,7 +170,7 @@ $navStyle = "";
             </div>
           </div>
         </div>
-        <div class="idea-card reveal-delay-2">
+        <div class="idea-card">
           <img class="idea-card__img" src="/assets/images/six-ideas/Ecological%20Preservation.webp"
             alt="Ecological Preservation" loading="lazy">
           <div class="idea-card__overlay-base"></div>
@@ -182,7 +185,7 @@ $navStyle = "";
             </div>
           </div>
         </div>
-        <div class="idea-card reveal-delay-3">
+        <div class="idea-card">
           <img class="idea-card__img" src="/assets/images/six-ideas/Recycle%20Water%20&amp;%203R%20Waste.webp"
             alt="Recycle Waste &amp; 3R" loading="lazy">
           <div class="idea-card__overlay-base"></div>
@@ -204,12 +207,12 @@ $navStyle = "";
   <!-- FOUR PILLARS -->
   <section class="section-lg four-pillars-section"
     style="background-image: url('/assets/images/four-pillars/pillar-bg.webp'); background-size: cover; background-position: right bottom; overflow: hidden;">
-    <div class="section-header reveal" style="text-align: center; margin-bottom: 3rem; padding: 0 2rem;">
+    <div class="section-header" style="text-align: center; margin-bottom: 3rem; padding: 0 2rem;">
       <span class="section-label">Our Commitment</span>
-      <h2>Through The Implementation<br>of These Four Pillars</h2>
+      <h2 class="reveal reveal-delay-1">Through The Implementation<br>of These Four Pillars</h2>
     </div>
 
-    <div class="pillars-swiper-container reveal">
+    <div class="pillars-swiper-container">
       <div class="swiper pillars-swiper">
         <div class="swiper-wrapper">
           <!-- Slide 1: Nature -->
@@ -274,13 +277,14 @@ $navStyle = "";
   <!-- DEVELOPER -->
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal" style="margin-bottom: 1rem;"><span class="section-label">Developer &amp;
+      <div class="section-header" style="margin-bottom: 1rem;"><span class="section-label">Developer &amp;
           Partnership</span>
       </div>
-      <div class="reveal" style="max-width:800px;margin:0 auto;text-align:center;">
-        <img src="/assets/images/about/member-of-sintesa.webp" alt="Minahasa Permai Resort Development"
-          style="max-width: 80%; height: auto; margin-bottom: 0rem;">
-        <p style="color:var(--slate);max-width:650px;margin:0 auto;">Our team at Pulisanbay — SEZ Likupang consists of
+      <div style="max-width:800px;margin:0 auto;text-align:center;">
+        <img class="reveal reveal-delay-1" src="/assets/images/about/member-of-sintesa.webp"
+          alt="Minahasa Permai Resort Development" style="max-width: 80%; height: auto; margin-bottom: 0rem;">
+        <p class="reveal reveal-delay-2" style="color:var(--slate);max-width:650px;margin:0 auto;">Our team at
+          Pulisanbay — SEZ Likupang consists of
           experienced professionals in the field of real estate development. With expertise in design, construction, and
           project management, PT Minahasa Permai Resort Development (MPRD), a proud member of the Sintesa Group, is
           ready to provide the best solutions for every client's needs.</p>
@@ -291,12 +295,13 @@ $navStyle = "";
   <!-- PARTNERS -->
   <section class="section section-bg-sand">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Collaborations</span>
-        <h2>Our Partners</h2>
-        <p>Strategic partnerships that strengthen our commitment to sustainable development and world-class experiences.
+      <div class="section-header"><span class="section-label">Collaborations</span>
+        <h2 class="reveal reveal-delay-1">Our Partners</h2>
+        <p class="reveal reveal-delay-2">Strategic partnerships that strengthen our commitment to sustainable
+          development and world-class experiences.
         </p>
       </div>
-      <div class="partners-grid reveal">
+      <div class="partners-grid reveal reveal-delay-3">
         <div class="partner-card">
           <img src="/assets/images/partnerships/yayasan_indonesia_biru-logo.webp" alt="Indonesia Biru Foundation"
             class="partner-logo">
@@ -338,23 +343,21 @@ $navStyle = "";
   <!-- LOCATION & ACCESSIBILITY -->
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal" style="margin-bottom: 3rem;">
+      <div class="section-header" style="margin-bottom: 3rem;">
         <span class="section-label">Location</span>
-        <h2>Find Us</h2>
-        <p>Located in the heart of Likupang SEZ, Desa Pulisan, North Sulawesi. Pulisanbay is the gateway to Eastern Indonesia's natural wonders.</p>
+        <h2 class="reveal reveal-delay-1">Find Us</h2>
+        <p class="reveal reveal-delay-2">Located in the heart of Likupang SEZ, Desa Pulisan, North Sulawesi. Pulisanbay
+          is the gateway to Eastern
+          Indonesia's natural wonders.</p>
       </div>
-      
-      <div class="reveal" style="overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.08);">
-        <iframe 
-          src="https://maps.google.com/maps?q=KEK%20Pariwisata%20Likupang,%20North%20Sulawesi&t=k&z=14&ie=UTF8&iwloc=&output=embed" 
-          width="100%" 
-          height="500" 
-          style="border:0; display: block; filter: grayscale(50%) contrast(95%); transition: filter 0.3s ease;" 
-          allowfullscreen="" 
-          loading="lazy" 
-          referrerpolicy="no-referrer-when-downgrade"
-          onmouseover="this.style.filter='none'"
-          onmouseout="this.style.filter='grayscale(15%) contrast(95%)'">
+
+      <div style="overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.08);">
+        <iframe
+          src="https://maps.google.com/maps?q=KEK%20Pariwisata%20Likupang,%20North%20Sulawesi&t=k&z=14&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="500"
+          style="border:0; display: block; filter: grayscale(50%) contrast(95%); transition: filter 0.3s ease;"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(15%) contrast(95%)'">
         </iframe>
       </div>
     </div>

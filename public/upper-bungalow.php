@@ -18,10 +18,10 @@ $navStyle = ""; ?>
 
   <section class="section-lg section-bg-white">
     <div class="container">
-      <div class="section-header reveal"><span class="section-label">Gallery</span>
-        <h2>Your Perch Above Paradise</h2>
+      <div class="section-header"><span class="section-label">Gallery</span>
+        <h2 class="reveal reveal-delay-1">Your Perch Above Paradise</h2>
       </div>
-      <div class="gallery-grid reveal">
+      <div class="gallery-grid">
         <div class="gallery-item"><img src="/assets/images/the-pulisan/upper-bungalow/upper-bungalow-balcony.webp" alt="Upper Bungalow Private Balcony"></div>
         <div class="gallery-item"><img src="/assets/images/the-pulisan/upper-bungalow/upper-bungalow-balcony2.webp" alt="Upper Bungalow Balcony Seating"></div>
         <div class="gallery-item"><img src="/assets/images/the-pulisan/upper-bungalow/upper-bungalow-bedroom.webp" alt="Upper Bungalow Hillside Bedroom"></div>
@@ -36,9 +36,9 @@ $navStyle = ""; ?>
   <section class="section-lg section-bg-sand">
     <div class="container">
       <div class="split-section">
-        <div class="reveal inclusions--teal"><span class="section-label">What's Included</span>
-          <h2>Your Stay Includes</h2>
-          <p style="color:var(--slate);margin-bottom:2rem;">The Upper Bungalow offers a premium hillside experience with
+        <div class="inclusions--teal"><span class="section-label">What's Included</span>
+          <h2 class="reveal reveal-delay-1">Your Stay Includes</h2>
+          <p class="reveal reveal-delay-2" style="color:var(--slate);margin-bottom:2rem;">The Upper Bungalow offers a premium hillside experience with
             panoramic views and elevated luxury.</p>
           <div class="feature-item">
             <div class="feature-icon feature-icon--hollow"><i class="fas fa-bed"></i></div>
@@ -93,7 +93,7 @@ $navStyle = ""; ?>
             <span class="toggle-label">More...</span>
           </button>
         </div>
-        <div class="reveal reveal-delay-2">
+        <div>
           <div class="section-img" style="box-shadow:var(--shadow-lg);"><img
               src="/assets/images/the-pulisan/upper-bungalow/upper-bungalow-bedroom2.webp" alt="Upper Bungalow Cozy Stay" class="img-cover"
               style="height:500px;"></div>
