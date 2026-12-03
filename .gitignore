@@ -17,3 +17,6 @@ node_modules/
 # bundled css/js
 public/assets/dist/js/*.min.js
 public/assets/dist/css/*.min.css
+
+# Agent
+AGENTS.md
