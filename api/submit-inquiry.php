@@ -3,11 +3,12 @@
  * submit-inquiry.php — API Endpoint for Contact Form
  * 
  * Receives JSON POST data from the inquiry form,
- * validates and sanitizes input, then stores it in SQLite.
+ * validates and sanitizes input, then stores it in the Supabase
+ * `inquiries` table.
  * Returns JSON response with success/error status.
  */
 
-require_once __DIR__ . '/../config/env.php';
+require_once __DIR__ . '/../config/supabase.php';
 
 header('Content-Type: application/json');
 
@@ -55,9 +56,6 @@ if (isset($_SESSION['last_submission_time'])) {
     }
 }
 
-// Database connection from config
-require_once __DIR__ . '/../config/db.php';
-
 // Parse JSON body — guard against malformed input
 $input = json_decode(file_get_contents('php://input'), true);
 
@@ -100,46 +98,22 @@ $whatsapp = htmlspecialchars($whatsapp, ENT_QUOTES, 'UTF-8');
 $message = htmlspecialchars($message, ENT_QUOTES, 'UTF-8');
 
 // Insert via Supabase REST API (bypasses shared hosting outbound firewall blocks on port 5432)
-$supabaseUrl = getenv('SUPABASE_URL') ?: $_ENV['SUPABASE_URL'] ?? '';
-$supabaseKey = getenv('SUPABASE_KEY') ?: $_ENV['SUPABASE_KEY'] ?? '';
-
-if (empty($supabaseUrl) || empty($supabaseKey)) {
+if (!supabaseConfigured()) {
     error_log('Supabase credentials are not configured.');
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Server configuration error.']);
     exit;
 }
 
-$restEndpoint = rtrim($supabaseUrl, '/') . '/rest/v1/inquiries';
-$payload = json_encode([
+$insert = supabaseInsert('inquiries', [
     'name' => $name,
     'email' => $email,
     'whatsapp' => $whatsapp,
     'message' => $message
 ]);
 
-$ch = curl_init($restEndpoint);
-curl_setopt_array($ch, [
-    CURLOPT_POST => true,
-    CURLOPT_POSTFIELDS => $payload,
-    CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_HTTPHEADER => [
-        'apikey: ' . $supabaseKey,
-        'Authorization: Bearer ' . $supabaseKey,
-        'Content-Type: application/json',
-        'Prefer: return=minimal'
-    ],
-    CURLOPT_TIMEOUT => 30,
-    CURLOPT_SSL_VERIFYPEER => ($appEnv === 'production')
-]);
-
-$curlResponse = curl_exec($ch);
-$httpStatus = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-$curlError = curl_error($ch);
-curl_close($ch);
-
-if ($curlError || $httpStatus >= 300) {
-    error_log('Supabase REST API insert failed: HTTP ' . $httpStatus . ' | ' . $curlResponse . ' | cURL: ' . $curlError);
+if (!supabaseSucceeded($insert)) {
+    error_log('Supabase REST API insert failed: HTTP ' . $insert['status'] . ' | ' . $insert['body'] . ' | cURL: ' . $insert['error']);
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Server error. Please try again later.']);
     exit;

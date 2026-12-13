@@ -10,7 +10,7 @@
  * 
  * Usage:
  *   require_once __DIR__ . '/../config/env.php';
- *   $value = getenv('APP_ENV');
+ *   $value = envValue('APP_ENV');
  */
 
 (function () {
@@ -31,3 +31,11 @@
 
     $loaded = true;
 })();
+
+/**
+ * Returns an environment variable, or '' when it is not set.
+ */
+function envValue(string $name): string
+{
+    return getenv($name) ?: $_ENV[$name] ?? '';
+}
