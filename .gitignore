@@ -20,3 +20,4 @@ public/assets/dist/css/*.min.css
 
 # Agent
 AGENTS.md
+docs/agents/*

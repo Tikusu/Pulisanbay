@@ -8,7 +8,7 @@
  * Returns JSON response with success/error status.
  */
 
-require_once __DIR__ . '/../config/env.php';
+require_once __DIR__ . '/../config/supabase.php';
 
 header('Content-Type: application/json');
 
@@ -134,11 +134,9 @@ if ($mimeType !== 'application/pdf' || $originalExtension !== 'pdf') {
 }
 
 // Upload CV to Supabase Storage via REST API
-$supabaseUrl    = getenv('SUPABASE_URL') ?: $_ENV['SUPABASE_URL'] ?? '';
-$supabaseKey    = getenv('SUPABASE_KEY') ?: $_ENV['SUPABASE_KEY'] ?? '';
-$storageBucket  = getenv('SUPABASE_STORAGE_BUCKET') ?: $_ENV['SUPABASE_STORAGE_BUCKET'] ?? '';
+$storageBucket = envValue('SUPABASE_STORAGE_BUCKET');
 
-if (empty($supabaseUrl) || empty($supabaseKey) || empty($storageBucket)) {
+if (!supabaseConfigured() || $storageBucket === '') {
     error_log('Supabase Storage credentials are not configured.');
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Server configuration error. Please contact support.']);
@@ -147,7 +145,6 @@ if (empty($supabaseUrl) || empty($supabaseKey) || empty($storageBucket)) {
 
 // Generate a unique, safe filename
 $uniqueFilename = 'cv_' . bin2hex(random_bytes(10)) . '.pdf';
-$storageEndpoint = rtrim($supabaseUrl, '/') . '/storage/v1/object/' . $storageBucket . '/' . $uniqueFilename;
 
 $fileContents = file_get_contents($cvFile['tmp_name']);
 if ($fileContents === false) {
@@ -156,38 +153,24 @@ if ($fileContents === false) {
     exit;
 }
 
-$ch = curl_init($storageEndpoint);
-curl_setopt_array($ch, [
-    CURLOPT_CUSTOMREQUEST  => 'POST',
-    CURLOPT_POSTFIELDS     => $fileContents,
-    CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_HTTPHEADER     => [
-        'Authorization: Bearer ' . $supabaseKey,
-        'Content-Type: application/pdf',
-        'x-upsert: false',
-    ],
-    CURLOPT_TIMEOUT        => 30,
-    CURLOPT_SSL_VERIFYPEER => ($appEnv === 'production'),
+$upload = supabaseRequest('POST', '/storage/v1/object/' . $storageBucket . '/' . $uniqueFilename, $fileContents, [
+    'Content-Type: application/pdf',
+    'x-upsert: false',
 ]);
 
-$curlResponse = curl_exec($ch);
-$httpStatus   = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-$curlError    = curl_error($ch);
-curl_close($ch);
-
-if ($curlError || ($httpStatus !== 200 && $httpStatus !== 200)) {
-    error_log('Supabase Storage upload failed: HTTP ' . $httpStatus . ' | ' . $curlResponse . ' | cURL: ' . $curlError);
+if (!supabaseSucceeded($upload)) {
+    error_log('Supabase Storage upload failed: HTTP ' . $upload['status'] . ' | ' . $upload['body'] . ' | cURL: ' . $upload['error']);
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Failed to upload CV. Please try again.']);
     exit;
 }
 
-// Build the public/storage URL for the uploaded file
-$cvStoragePath = rtrim($supabaseUrl, '/') . '/storage/v1/object/public/' . $storageBucket . '/' . $uniqueFilename;
+// The bucket is private: store the object path, not a URL. Staff open the CV
+// from the Supabase dashboard or through a signed URL.
+$cvStoragePath = $storageBucket . '/' . $uniqueFilename;
 
 // Insert Application into Supabase Database via REST API (bypasses shared hosting outbound firewall blocks on port 5432)
-$restEndpoint = rtrim($supabaseUrl, '/') . '/rest/v1/job_applications';
-$payload = json_encode([
+$insert = supabaseInsert('job_applications', [
     'name' => $name,
     'email' => $email,
     'phone' => $phone,
@@ -197,28 +180,8 @@ $payload = json_encode([
     'cv_path' => $cvStoragePath
 ]);
 
-$ch2 = curl_init($restEndpoint);
-curl_setopt_array($ch2, [
-    CURLOPT_POST => true,
-    CURLOPT_POSTFIELDS => $payload,
-    CURLOPT_RETURNTRANSFER => true,
-    CURLOPT_HTTPHEADER => [
-        'apikey: ' . $supabaseKey,
-        'Authorization: Bearer ' . $supabaseKey,
-        'Content-Type: application/json',
-        'Prefer: return=minimal'
-    ],
-    CURLOPT_TIMEOUT => 30,
-    CURLOPT_SSL_VERIFYPEER => ($appEnv === 'production')
-]);
-
-$curlResponse2 = curl_exec($ch2);
-$httpStatus2 = curl_getinfo($ch2, CURLINFO_HTTP_CODE);
-$curlError2 = curl_error($ch2);
-curl_close($ch2);
-
-if ($curlError2 || $httpStatus2 >= 300) {
-    error_log('Job application DB insert failed: HTTP ' . $httpStatus2 . ' | ' . $curlResponse2 . ' | cURL: ' . $curlError2);
+if (!supabaseSucceeded($insert)) {
+    error_log('Application DB insert failed: HTTP ' . $insert['status'] . ' | ' . $insert['body'] . ' | cURL: ' . $insert['error']);
     http_response_code(500);
     echo json_encode(['success' => false, 'error' => 'Server error. Please try again later.']);
     exit;
